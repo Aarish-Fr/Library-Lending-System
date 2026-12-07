@@ -1,0 +1,32 @@
+[build-system]
+requires        = ["setuptools >= 68.0"]
+build-backend   = "setuptools.build_meta"
+
+[project]
+name            = "library-lending-system"
+version         = "0.1.0"
+requires-python = ">=3.11"
+dependencies    = [
+    "alembic            >=1.20.0",
+    "fastapi[standard]  >=0.143.0",
+    "psycopg2-binary    >=2.9.13",
+    "pwdlib[argon2]>=0.4.2",
+    "pyjwt>=2.15.1",
+    "python-dotenv      >=1.2.4",
+    "sqlalchemy         >=2.1.4",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+]
+
+[tool.setuptools.packages.find]
+where       = ["src"]
+
+[tool.fastapi]
+entrypoint  = "library_lending.main:app"
+
+[tool.pytest.ini_options]
+pythonpath  = ["."]
+testpaths   = ["tests"]
