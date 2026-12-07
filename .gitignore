@@ -3,12 +3,15 @@
 __pycache__/
 *.py[cod]
 *$py.class
+*.so
 
 # Virtual environments
 .venv/
 venv/
 env/
 ENV/
+env.bak/
+venv.bak/
 
 # Environment variables and secrets
 .env
@@ -22,32 +25,67 @@ ENV/
 .coverage.*
 htmlcov/
 .hypothesis/
+.tox/
+.nox/
+.cache/
+nosetests.xml
+coverage.xml
 
 # Python tooling
 .ruff_cache/
 .mypy_cache/
+.dmypy.json
+dmypy.json
 .pyre/
 .pytype/
+cython_debug/
 
 # Build and distribution
 build/
 dist/
 *.egg-info/
+.eggs/
+wheels/
+develop-eggs/
+.installed.cfg
 
 # Local databases
 *.db
 *.sqlite3
 *.sqlite3-journal
+db.sqlite3
+
+# IDE
+.vscode/
+.idea/
+.spyderproject
+.spyproject
+.ropeproject
 
 # OS clutter
 .DS_Store
 Thumbs.db
 
-# IDE
-.vscode/
-.idea/
-
-# Temporary files
+# Docker and temporary files
 tempCodeRunnerFile.py
 
-# Keep uv.lock tracked
+# Redis and task queues
+*.rdb
+*.aof
+celerybeat-schedule*
+celerybeat.pid
+
+# Documentation
+docs/_build/
+site/
+
+# Other Python tools
+.ipynb_checkpoints/
+.pypirc
+.streamlit/secrets.toml
+.abstra/
+.pdm-python
+.pdm-build/
+__pypackages__/
+
+# Keep uv.lock tracked for reproducible dependencies
